@@ -1,3 +1,9 @@
+form {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
