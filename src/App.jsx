@@ -4,7 +4,7 @@ import { EducationalInfoForm } from './components/EducationalInfoForm'
 import { PracticalInfoForm } from './components/PracticalInfoForm'
 import { ShowInformationPage } from './components/ShowInformationPage'
 
-import './App.css'
+import './styles/App.css'
 
 function App() {
  const [ generalInfo, setGeneralInfo ] = useState(null)
